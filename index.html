@@ -1,0 +1,1238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aesthetica by Dr Aatika Batool | Dermatology Clinic</title>
+  <meta name="description" content="Premium dermatology and aesthetic treatments in Karachi. Book your consultation with Dr. Aatika Batool." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #fff9f5;
+      --surface: #ffffff;
+      --surface-soft: #fff4ee;
+      --text: #2f2927;
+      --muted: #6b6360;
+      --accent: #c88376;
+      --accent-deep: #a96458;
+      --line: #f0dfd7;
+      --shadow: 0 12px 30px rgba(89, 56, 42, 0.12);
+      --radius-lg: 28px;
+      --radius-md: 18px;
+      --radius-sm: 12px;
+      --container: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 15% 10%, #ffe8dc 0%, transparent 34%),
+        radial-gradient(circle at 85% 18%, #fdebe4 0%, transparent 28%),
+        linear-gradient(180deg, #fffaf7 0%, #fff7f3 100%);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(92%, var(--container));
+      margin-inline: auto;
+    }
+
+    .section {
+      padding: 86px 0;
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 42px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      padding: 7px 16px;
+      border-radius: 999px;
+      background: #fff1ea;
+      color: #9d5f53;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(1.95rem, 4vw, 3rem);
+      line-height: 1.08;
+      margin-bottom: 10px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+
+    .section-lead {
+      color: var(--muted);
+      max-width: 650px;
+      margin: 0 auto;
+      font-size: 0.98rem;
+    }
+
+    .header-wrap {
+      position: sticky;
+      top: 12px;
+      z-index: 50;
+      padding-top: 16px;
+    }
+
+    .header {
+      border: 1px solid #f3dfd6;
+      background: rgba(255, 255, 255, 0.82);
+      box-shadow: 0 8px 26px rgba(95, 70, 57, 0.08);
+      backdrop-filter: blur(12px);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 18px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-logo {
+      width: 50px;
+      height: 50px;
+      border-radius: 12px;
+      border: 1px solid #ecd7cd;
+      background: #fff;
+      padding: 4px;
+      object-fit: contain;
+      box-shadow: 0 8px 18px rgba(101, 74, 63, 0.14);
+    }
+
+    .brand-copy {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-copy strong {
+      font-size: 0.95rem;
+      letter-spacing: 0.02em;
+    }
+
+    .brand-copy span {
+      color: var(--muted);
+      font-size: 0.77rem;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 0.9rem;
+      color: #5a4f4b;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .nav-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1px solid #e8d1c7;
+      background: #fff;
+      color: #7e544a;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 8px 18px rgba(101, 74, 63, 0.08);
+    }
+
+    .nav-toggle svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .nav a {
+      position: relative;
+      transition: color 0.25s ease;
+    }
+
+    .nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -4px;
+      height: 2px;
+      background: var(--accent);
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform 0.25s ease;
+    }
+
+    .nav a:hover {
+      color: var(--accent-deep);
+    }
+
+    .nav a:hover::after {
+      transform: scaleX(1);
+    }
+
+    .hero {
+      padding: 84px 0 40px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 34px;
+      align-items: center;
+    }
+
+    .hero-copy h1 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(2.3rem, 5vw, 4.4rem);
+      line-height: 0.98;
+      margin-bottom: 20px;
+      letter-spacing: 0.01em;
+    }
+
+    .hero-copy .subhead {
+      font-weight: 500;
+      color: #745f59;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      font-size: 0.78rem;
+      margin-bottom: 10px;
+    }
+
+    .hero-copy .tagline {
+      font-size: clamp(1rem, 2.5vw, 1.22rem);
+      color: var(--accent-deep);
+      font-weight: 500;
+      margin-bottom: 14px;
+    }
+
+    .hero-copy p {
+      color: var(--muted);
+      max-width: 620px;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .btn {
+      border: none;
+      border-radius: 999px;
+      padding: 13px 22px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease, color 0.25s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #c98174, #aa6457);
+      color: #fff;
+      box-shadow: 0 12px 24px rgba(165, 102, 86, 0.3);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 30px rgba(165, 102, 86, 0.36);
+    }
+
+    .btn-outline {
+      border: 1px solid #e5c7ba;
+      background: #fff;
+      color: #7e544a;
+    }
+
+    .btn-outline:hover {
+      transform: translateY(-2px);
+      border-color: #cd8d80;
+      color: #a15d50;
+      box-shadow: 0 10px 24px rgba(179, 130, 113, 0.18);
+    }
+
+    .hero-points {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 13px;
+      border-radius: 999px;
+      background: #fff;
+      border: 1px solid #f0ddd4;
+      color: #5f504c;
+      font-size: 0.82rem;
+      box-shadow: 0 8px 20px rgba(102, 72, 60, 0.08);
+    }
+
+    .hero-visual {
+      position: relative;
+      isolation: isolate;
+    }
+
+    .visual-card {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid #efd9cd;
+      box-shadow: var(--shadow);
+      background: #fff;
+    }
+
+    .visual-card img {
+      height: 560px;
+    }
+
+    .floating-stat {
+      position: absolute;
+      bottom: 20px;
+      right: -14px;
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid #ecd8cf;
+      backdrop-filter: blur(10px);
+      border-radius: 14px;
+      padding: 10px 14px;
+      box-shadow: 0 14px 30px rgba(90, 58, 45, 0.16);
+      max-width: 180px;
+    }
+
+    .floating-stat strong {
+      display: block;
+      color: var(--accent-deep);
+      font-size: 1.1rem;
+      margin-bottom: 2px;
+    }
+
+    .floating-stat span {
+      font-size: 0.8rem;
+      color: #6f6662;
+      line-height: 1.3;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 34px;
+      align-items: center;
+    }
+
+    .about-img {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid #edd8ce;
+      box-shadow: var(--shadow);
+    }
+
+    .about-img img {
+      height: 480px;
+    }
+
+    .about-content {
+      background: linear-gradient(180deg, #fff 0%, #fff9f6 100%);
+      border: 1px solid var(--line);
+      padding: 30px;
+      border-radius: var(--radius-lg);
+      box-shadow: 0 14px 26px rgba(114, 89, 77, 0.08);
+    }
+
+    .about-content h3 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(1.8rem, 3vw, 2.5rem);
+      margin-bottom: 12px;
+      line-height: 1.1;
+    }
+
+    .about-content p {
+      color: var(--muted);
+      margin-bottom: 18px;
+      font-size: 0.96rem;
+    }
+
+    .credentials {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .credentials span {
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: #fff;
+      border: 1px solid #ebd8d0;
+      font-size: 0.83rem;
+      color: #5b4f4a;
+      font-weight: 500;
+    }
+
+    .about-meta {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .meta-box {
+      background: #fff;
+      border: 1px solid #ecdcd5;
+      border-radius: 14px;
+      padding: 12px 14px;
+    }
+
+    .meta-box h4 {
+      color: #9b6256;
+      margin-bottom: 3px;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .meta-box p {
+      margin: 0;
+      color: #4b4140;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 15px;
+    }
+
+    .service-card {
+      background: linear-gradient(180deg, #fff 0%, #fff8f4 100%);
+      border: 1px solid #f0ded6;
+      border-radius: var(--radius-md);
+      padding: 14px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+      min-height: 290px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      border-color: #dfb7aa;
+      box-shadow: 0 14px 26px rgba(117, 83, 70, 0.14);
+    }
+
+    .service-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: inline-grid;
+      place-items: center;
+      background: #fff2eb;
+      color: #a76053;
+      margin-bottom: 14px;
+    }
+
+    .service-media {
+      height: 128px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #ecd8cf;
+      margin-bottom: 12px;
+    }
+
+    .service-media img {
+      height: 100%;
+      transition: transform 0.45s ease;
+    }
+
+    .service-card:hover .service-media img {
+      transform: scale(1.07);
+    }
+
+    .service-content {
+      padding: 4px 6px 8px;
+    }
+
+    .service-card h3 {
+      font-size: 1.01rem;
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 0.87rem;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .gallery figure {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid #eedbd3;
+      box-shadow: 0 12px 24px rgba(109, 82, 70, 0.12);
+      background: #fff;
+      aspect-ratio: 1 / 1.08;
+    }
+
+    .gallery img {
+      height: 100%;
+      transition: transform 0.55s ease;
+    }
+
+    .gallery figure:hover img {
+      transform: scale(1.05);
+    }
+
+    .label {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      padding: 7px 11px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #fff;
+      backdrop-filter: blur(4px);
+    }
+
+    .before {
+      background: rgba(130, 110, 104, 0.75);
+    }
+
+    .after {
+      background: rgba(169, 97, 81, 0.82);
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .why-item {
+      background: #fff;
+      border: 1px solid #efe0d8;
+      border-radius: var(--radius-md);
+      padding: 20px;
+      box-shadow: 0 10px 24px rgba(109, 79, 67, 0.08);
+    }
+
+    .why-item h3 {
+      margin: 10px 0 8px;
+      font-size: 1rem;
+    }
+
+    .why-item p {
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .appointment-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .appointment-card,
+    .contact-card {
+      background: linear-gradient(180deg, #fff 0%, #fff9f5 100%);
+      border: 1px solid #f0ddd5;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+      padding: 28px;
+    }
+
+    .appointment-card h3,
+    .contact-card h3 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(1.8rem, 3vw, 2.2rem);
+      margin-bottom: 8px;
+      line-height: 1.1;
+    }
+
+    .appointment-card p,
+    .contact-card p {
+      color: var(--muted);
+      margin-bottom: 18px;
+      font-size: 0.92rem;
+    }
+
+    .field {
+      margin-bottom: 12px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.8rem;
+      color: #665b58;
+      font-weight: 500;
+      margin-bottom: 6px;
+    }
+
+    .field input,
+    .field textarea {
+      width: 100%;
+      border: 1px solid #e9d7cf;
+      background: #fff;
+      border-radius: 12px;
+      padding: 12px 14px;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.92rem;
+      transition: border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .field textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .field input:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: #cf9184;
+      box-shadow: 0 0 0 3px rgba(201, 129, 116, 0.16);
+    }
+
+    .form-note {
+      margin-top: 10px;
+      font-size: 0.82rem;
+      color: #725f59;
+      min-height: 22px;
+    }
+
+    .contact-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .contact-list li {
+      border: 1px solid #ebd9d1;
+      background: #fff;
+      border-radius: 12px;
+      padding: 12px;
+      font-size: 0.89rem;
+      color: #574c49;
+    }
+
+    .contact-list strong {
+      display: block;
+      margin-bottom: 3px;
+      color: #8f594e;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .map {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid #ecd9d1;
+      min-height: 250px;
+    }
+
+    .map iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 250px;
+      border: 0;
+    }
+
+    .footer {
+      padding: 34px 0 40px;
+      text-align: center;
+      color: #7d706c;
+      font-size: 0.86rem;
+    }
+
+    .float-whatsapp {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 120;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(180deg, #2bd36a, #18a34a);
+      color: #fff;
+      box-shadow: 0 14px 24px rgba(13, 118, 50, 0.33);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .float-whatsapp:hover {
+      transform: translateY(-2px) scale(1.03);
+      box-shadow: 0 18px 30px rgba(11, 107, 44, 0.4);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    .reveal.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 1100px) {
+      .services-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .why-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        padding-top: 58px;
+      }
+
+      .hero-grid,
+      .about-grid,
+      .appointment-wrap {
+        grid-template-columns: 1fr;
+      }
+
+      .visual-card img {
+        height: 440px;
+      }
+
+      .about-img img {
+        height: 400px;
+      }
+
+      .floating-stat {
+        right: 10px;
+      }
+
+      .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .header-wrap {
+        top: 8px;
+      }
+
+      .header {
+        align-items: center;
+        flex-wrap: wrap;
+      }
+
+      .brand {
+        flex: 1;
+      }
+
+      .nav-toggle {
+        display: inline-flex;
+      }
+
+      .nav {
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        gap: 12px;
+        max-height: 0;
+        overflow: hidden;
+        opacity: 0;
+        pointer-events: none;
+        transition: max-height 0.3s ease, opacity 0.3s ease, padding 0.3s ease;
+        padding: 0;
+      }
+
+      .header.menu-open .nav {
+        max-height: 260px;
+        opacity: 1;
+        pointer-events: auto;
+        border-top: 1px solid #edd9cf;
+        padding-top: 12px;
+        margin-top: 10px;
+      }
+
+      .brand-copy strong {
+        font-size: 0.9rem;
+      }
+
+      .brand-copy span {
+        font-size: 0.74rem;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .section {
+        padding: 72px 0;
+      }
+
+      .services-grid,
+      .gallery,
+      .why-grid,
+      .about-meta {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-actions {
+        width: 100%;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+        text-align: center;
+      }
+
+      .hero-points {
+        flex-direction: column;
+      }
+
+      .about-content,
+      .appointment-card,
+      .contact-card {
+        padding: 22px;
+      }
+
+      .visual-card img {
+        height: 360px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container header-wrap">
+    <header class="header">
+      <a href="#home" class="brand" aria-label="Aesthetica home">
+        <img class="brand-logo" src="logo.jpg" alt="Aesthetica clinic logo" />
+        <span class="brand-copy">
+          <strong>Aesthetica by Dr Aatika Batool</strong>
+          <span>Dermatology & Aesthetic Treatments</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-controls="primaryNav" aria-expanded="false" aria-label="Toggle navigation menu">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <nav class="nav" id="primaryNav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#results">Results</a>
+        <a href="#appointment">Appointment</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+  </div>
+
+  <main id="home">
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="subhead">Karachi's Trusted Skin Clinic</p>
+          <h1>Aesthetica by Dr Aatika Batool</h1>
+          <p class="tagline">Healthy Skin, Confident You</p>
+          <p>
+            Personalized dermatology and cosmetology care designed to restore healthy skin,
+            boost confidence, and deliver naturally beautiful, long-lasting results.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/923295065343?text=Assalamualaikum%20Doctor%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">Book via WhatsApp</a>
+            <a class="btn btn-outline" href="tel:+923295065343">Call Now</a>
+          </div>
+          <div class="hero-points" aria-label="Clinic highlights">
+            <span class="chip">20+ Years Experience</span>
+            <span class="chip">Renowned Cosmetologist in Karachi</span>
+            <span class="chip">Advanced Aesthetic Technology</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="visual-card">
+            <img src="https://images.pexels.com/photos/4586728/pexels-photo-4586728.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Dermatology consultation at a premium clinic" loading="lazy" />
+          </div>
+          <div class="floating-stat">
+            <strong>5-Star Care</strong>
+            <span>Trusted by patients for ethical treatment plans and premium care experience.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="about-img reveal">
+          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1200&q=80" alt="Young white female dermatologist portrait" loading="lazy" />
+        </div>
+
+        <div class="about-content reveal">
+          <span class="eyebrow">About the Doctor</span>
+          <h3>Dr. Aatika Batool</h3>
+          <p>
+            Dr. Aatika Batool is a Dermatologist and Cosmetologist with over two decades of
+            clinical experience in skin, hair, and aesthetic medicine. She is known for combining
+            medical expertise with a patient-first approach to create safe, natural, and confidence-building outcomes.
+          </p>
+
+          <div class="credentials" aria-label="Doctor qualifications">
+            <span>M.B.B.S (Dow)</span>
+            <span>D.Derm</span>
+            <span>M.Sc (Dermatology) (UK)</span>
+          </div>
+
+          <div class="about-meta">
+            <div class="meta-box">
+              <h4>Experience</h4>
+              <p>20+ Years</p>
+            </div>
+            <div class="meta-box">
+              <h4>Specialty</h4>
+              <p>Dermatology & Cosmetology</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Treatments</span>
+          <h2 class="section-title">Comprehensive Skin & Aesthetic Services</h2>
+          <p class="section-lead">Targeted, doctor-led treatment plans tailored to your skin type, concerns, and long-term goals.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-media">
+              <img src="https://images.pexels.com/photos/6475980/pexels-photo-6475980.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Acne treatment serum application" loading="lazy" />
+            </div>
+            <div class="service-content">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6 7.5C6 5.015 8.015 3 10.5 3h3A4.5 4.5 0 0 1 18 7.5v.5a2 2 0 0 0 .586 1.414l.914.914A3 3 0 0 1 20.38 13l-.36.72a4 4 0 0 1-3.578 2.21H8.5A2.5 2.5 0 0 1 6 13.43V7.5Z" stroke="currentColor" stroke-width="1.6"/></svg>
+              </div>
+              <h3>Acne Treatment</h3>
+              <p>Evidence-based plans for active acne, acne marks, and scar control.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-media">
+              <img src="https://images.pexels.com/photos/28994390/pexels-photo-28994390.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Hair roots serum application for hair loss care" loading="lazy" />
+            </div>
+            <div class="service-content">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 4c1.2 2 4.8 4.1 4.8 8.1A4.8 4.8 0 1 1 7.2 12.1C7.2 8.1 10.8 6 12 4Z" stroke="currentColor" stroke-width="1.6"/><path d="M12 8v8" stroke="currentColor" stroke-width="1.6"/></svg>
+              </div>
+              <h3>Hair Loss / PRP</h3>
+              <p>Scalp assessment and PRP protocols to support healthy hair growth.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-media">
+              <img src="https://images.pexels.com/photos/29648627/pexels-photo-29648627.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Skin rejuvenation microdermabrasion treatment" loading="lazy" />
+            </div>
+            <div class="service-content">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="8" stroke="currentColor" stroke-width="1.6"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="1.6"/></svg>
+              </div>
+              <h3>Skin Rejuvenation</h3>
+              <p>Revitalizing treatments for glow, texture, hydration, and tone balance.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-media">
+              <img src="https://images.pexels.com/photos/35103885/pexels-photo-35103885.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Laser hair removal procedure in clinic" loading="lazy" />
+            </div>
+            <div class="service-content">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 12h18M12 3l3 9-3 9-3-9 3-9Z" stroke="currentColor" stroke-width="1.6"/></svg>
+              </div>
+              <h3>Laser Hair Removal</h3>
+              <p>Precision laser sessions focused on comfort, hygiene, and safe results.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-media">
+              <img src="https://images.pexels.com/photos/3985311/pexels-photo-3985311.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Anti-aging botox facial injection treatment" loading="lazy" />
+            </div>
+            <div class="service-content">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="7" stroke="currentColor" stroke-width="1.6"/></svg>
+              </div>
+              <h3>Anti-aging / Botox</h3>
+              <p>Subtle, refined aesthetic enhancement to maintain natural expressions.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="results" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Real Transformations</span>
+          <h2 class="section-title">Before & After Gallery</h2>
+          <p class="section-lead">A curated visual showcase of improvement journeys from our treatment-focused care plans.</p>
+        </div>
+
+        <div class="gallery">
+          <figure class="reveal">
+            <img src="https://images.pexels.com/photos/6475987/pexels-photo-6475987.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Before treatment acne-prone skin close-up" loading="lazy" />
+            <span class="label before">Before</span>
+          </figure>
+          <figure class="reveal">
+            <img src="https://images.pexels.com/photos/3762760/pexels-photo-3762760.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="After treatment radiant clear skin result" loading="lazy" />
+            <span class="label after">After</span>
+          </figure>
+          <figure class="reveal">
+            <img src="https://images.pexels.com/photos/5588000/pexels-photo-5588000.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Before treatment visible acne concern on cheek" loading="lazy" />
+            <span class="label before">Before</span>
+          </figure>
+          <figure class="reveal">
+            <img src="https://images.pexels.com/photos/9775369/pexels-photo-9775369.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="After treatment smoother and healthier facial skin" loading="lazy" />
+            <span class="label after">After</span>
+          </figure>
+          <figure class="reveal">
+            <img src="https://images.pexels.com/photos/5587981/pexels-photo-5587981.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Before treatment acne and uneven skin texture" loading="lazy" />
+            <span class="label before">Before</span>
+          </figure>
+          <figure class="reveal">
+            <img src="https://images.pexels.com/photos/8990301/pexels-photo-8990301.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="After treatment healthy skin and natural glow" loading="lazy" />
+            <span class="label after">After</span>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Why Patients Choose Us</span>
+          <h2 class="section-title">Clinical Expertise Meets Premium Care</h2>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-item reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3l7 4v5c0 5-3.5 7.5-7 9-3.5-1.5-7-4-7-9V7l7-4Z" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
+            <h3>Experienced Specialist</h3>
+            <p>20+ years of practical dermatology and cosmetology excellence.</p>
+          </article>
+
+          <article class="why-item reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2v20M2 12h20" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="7" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
+            <h3>Advanced Technology</h3>
+            <p>Modern equipment and updated protocols for safe precision treatments.</p>
+          </article>
+
+          <article class="why-item reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 13l4 4 12-12" stroke="currentColor" stroke-width="1.8"/></svg>
+            </div>
+            <h3>Hygienic Environment</h3>
+            <p>Strict clinic hygiene standards ensuring confidence in every procedure.</p>
+          </article>
+
+          <article class="why-item reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21s-6.5-4-6.5-9A3.5 3.5 0 0 1 12 10a3.5 3.5 0 0 1 6.5 2c0 5-6.5 9-6.5 9Z" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
+            <h3>Trusted by Patients</h3>
+            <p>Long-standing reputation for care quality, transparency, and real outcomes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="appointment" class="section">
+      <div class="container appointment-wrap">
+        <div class="appointment-card reveal">
+          <span class="eyebrow">Appointment Request</span>
+          <h3>Book Your Consultation</h3>
+          <p>Fill in your details and we will open WhatsApp with your pre-filled appointment request.</p>
+
+          <form id="appointmentForm" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your full name" required />
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" placeholder="03XX-XXXXXXX" required />
+            </div>
+            <div class="field">
+              <label for="message">Message / Concern</label>
+              <textarea id="message" name="message" placeholder="Tell us your skin concern" required></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Send on WhatsApp</button>
+            <p class="form-note" id="formNote" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div id="contact" class="contact-card reveal">
+          <span class="eyebrow">Contact</span>
+          <h3>Visit Our Clinic</h3>
+          <p>Consultations available at Noor Hospital, Gulberg Karachi.</p>
+
+          <ul class="contact-list">
+            <li>
+              <strong>Address</strong>
+              Noor Hospital, Gulberg Karachi, Karachi, Pakistan, 75300
+            </li>
+            <li>
+              <strong>Phone / WhatsApp</strong>
+              <a href="tel:+923295065343">+92 329 5065343</a>
+            </li>
+            <li>
+              <strong>Clinic Focus</strong>
+              Dermatology, Hair, Laser, Rejuvenation and Aesthetic Care
+            </li>
+          </ul>
+
+          <div class="map" aria-label="Clinic map location">
+            <iframe title="Noor Hospital Gulberg Karachi map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Noor%20Hospital%2C%20Gulberg%20Karachi%2C%20Karachi%2C%20Pakistan&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Aesthetica by Dr Aatika Batool. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <a class="float-whatsapp" href="https://wa.me/923295065343?text=Assalamualaikum%20Doctor%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M12 4a8 8 0 0 0-6.94 11.98L4 20l4.2-1.03A8 8 0 1 0 12 4Zm0 14.5c-1.2 0-2.3-.33-3.24-.9l-.23-.13-2.49.61.67-2.42-.15-.25A6.5 6.5 0 1 1 12 18.5Zm3.51-4.87c-.19-.1-1.13-.56-1.3-.62-.18-.06-.31-.1-.44.1-.13.2-.5.62-.62.75-.11.13-.22.15-.41.05-.18-.1-.78-.29-1.48-.93-.55-.49-.93-1.1-1.04-1.28-.11-.2-.01-.3.09-.4.08-.08.2-.22.28-.33.09-.1.12-.18.19-.3.06-.12.03-.23-.02-.33-.05-.1-.44-1.05-.6-1.43-.16-.38-.33-.32-.44-.32h-.38c-.12 0-.33.04-.5.22-.18.2-.68.66-.68 1.62 0 .95.7 1.86.8 1.99.1.12 1.36 2.08 3.31 2.91.46.2.82.32 1.1.42.46.15.88.13 1.2.08.36-.06 1.13-.46 1.29-.9.16-.44.16-.82.11-.9-.04-.08-.17-.13-.36-.23Z" fill="currentColor"/>
+    </svg>
+  </a>
+
+  <script>
+    const header = document.querySelector('.header');
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.querySelectorAll('.nav a');
+
+    if (header && navToggle) {
+      navToggle.addEventListener('click', () => {
+        const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+        navToggle.setAttribute('aria-expanded', String(!expanded));
+        header.classList.toggle('menu-open', !expanded);
+      });
+
+      navLinks.forEach((link) => {
+        link.addEventListener('click', () => {
+          if (window.innerWidth <= 900) {
+            header.classList.remove('menu-open');
+            navToggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      });
+
+      window.addEventListener('resize', () => {
+        if (window.innerWidth > 900) {
+          header.classList.remove('menu-open');
+          navToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+
+    const sections = document.querySelectorAll('.reveal');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    sections.forEach((section) => observer.observe(section));
+
+    const form = document.getElementById('appointmentForm');
+    const note = document.getElementById('formNote');
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const concern = document.getElementById('message').value.trim();
+
+      if (!name || !phone || !concern) {
+        note.textContent = 'Please complete all fields before sending your request.';
+        return;
+      }
+
+      const text = `Assalamualaikum Doctor, I would like to book an appointment. Name: ${name} Phone: ${phone} Concern: ${concern}`;
+      const url = `https://wa.me/923295065343?text=${encodeURIComponent(text)}`;
+
+      window.open(url, '_blank', 'noopener');
+      note.textContent = 'Opening WhatsApp with your appointment details...';
+      form.reset();
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
